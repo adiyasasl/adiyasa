@@ -8,7 +8,7 @@
 - GDevelop
 
 ### 🌐 Social Links
-- [Portfolio]([https://adiyasa.carrd.co/](https://adiyasasl.netlify.app/))
+- [Portfolio](https://adiyasasl.netlify.app/)
 - [LinkedIn](https://www.linkedin.com/in/adiyasa-setia-lesmana/)
 - [Itch.io Game Page](https://djurnalgames.itch.io/)
 
